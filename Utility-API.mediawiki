@@ -8,9 +8,9 @@ Here it is assumed that you already know at least the basic technical concepts o
 ==Installation==
 If you want to use, you just need to add this artifact to '''your app dependencies''' and then install it in your running environment:
 
-*org.universAAL.support/uAAL.utils/x.y.z
+*org.universAAL.support/utilities.api/x.y.z
 
-Because it´s not a bundle, remember to precede "wrap" in the run configurations, and you can leave the version blank to use the latest one. The sources can be found in [https://github.com/universAAL/utilities/tree/master/uAAL.utils].
+Because it´s not a bundle, remember to precede "wrap" in the run configurations, and you can leave the version blank to use the latest one. The sources can be found in [https://github.com/universAAL/utilities/tree/master/utilities.api].
 
 ==Basic Helper API==
 
